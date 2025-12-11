@@ -36,4 +36,4 @@ If a team member finds themselves in a conflict with one or more team members, t
 3. **Mediate with Puppets:** If the conflict persists, a mediation session using hand puppets will be held. Each party must communicate their grievances through the puppets.
 4. **Final Resolution:** As a last resort, the team will hold a Silent Disco where each member wears headphones playing different music. The conflict is considered resolved when all parties agree to the same dance moves.
 
-By following these communication expectations, Devedify ensures that our team remains unpredictably connected and creatively engaged in resolving conflicts.
+By following these communication expectations, it ensures that our team remains unpredictably connected and creatively engaged in resolving conflicts.
