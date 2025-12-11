@@ -13,7 +13,7 @@ WaterWize aims to provide a simple, intuitive way for people to view the correla
 - [Team Members](Team-Aquametric)
 - [Team Communication](Communication-and-Conflict-Resolution)
 - [Conflict Resolution](Conflict-Resolution)
-- [Team Roles for Upcoming Sprints](https://gitlab.socs.uoguelph.ca/groups/cis3760f24/aquametric/-/wikis/Team-Roles-for-Upcoming-Sprints)
+- [Team Roles for Upcoming Sprints](Team-Roles-for-Upcoming-Sprints)
 
 ## Developers
 
