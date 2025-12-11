@@ -3,11 +3,7 @@
 
 ### Diagram
 
-![Screenshot_2024-10-07_093740](uploads/778196a92fb634ca9530f50726b1a0dc/Screenshot_2024-10-07_093740.png)
-
-### Code
-
-```
+```mermaid
 architecture-beta
     group waterWize(cloud)[WaterWize]
 
