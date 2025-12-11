@@ -12,12 +12,12 @@ Welcome to the Aquametric Communication Expectations documentation. This guide o
 
 | Team Member          | Email                  |
 |----------------------|------------------------|
-| Ben Saunders-Henning | bsaund03@uoguelph.ca   |
-| Jordan Fulawka       | jfulawka@uoguelph.ca   |
-| Joel Harder          | jharde03@uoguelph.ca   |
-| Prateek              | pprateek@uoguelph.ca   |
-| Keiji Luu            | keiji@uoguelph.ca      |
-| Luke Tremble         | ltremble@uoguelph.ca   |
+| Ben Saunders-Henning | -   |
+| Jordan Fulawka       | -   |
+| Joel Harder          | -   |
+| Prateek              | -   |
+| Keiji Luu            | -   |
+| Luke Tremble         | -   |
 
 ## Messaging Platform
 
