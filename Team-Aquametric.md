@@ -31,8 +31,6 @@
 
 ### 3. **Joel Harder**
 
-<img src="uploads/ecde88c12fdf73fde01294d6b59fbd08/joelharder.png" width = 150>
-
 **Experience & Skillset:** 
 - **Prior Experience:** Worked as a full-stack software developer Co-op at Tulip Retail working with a React.js front-end and primarily PHP backend.
 - **Agile Skills:** Experience with daily scrum meetings.
